@@ -33,14 +33,16 @@
     "@toruslabs/oxlint-config-typescript": "^1.1.0",
     "@toruslabs/torus-scripts": "^9.0.2",
     "@types/node": "^26.6.6",
-    "@vitest/browser-playwright": "5.1.0",
-    "@vitest/coverage-istanbul": "5.1.0",
+    "@vitest/browser-playwright": "5.1.1",
+    "@vitest/coverage-istanbul": "5.1.1",
     "cross-env": "^10.1.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.1",
     "playwright": "^1.65.1",
     "typescript": "^7.0.2",
-    "vite-plus": "1.6.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+    "vite-plus": "1.8.0",
+    "vitest": "5.1.1"
   },
   "author": "Torus Labs",
   "license": "MIT",
@@ -56,8 +58,8 @@
     }
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.6.0",
-    "vitest": "5.1.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+    "vitest": "5.1.1"
   },
   "allowScripts": {
     "fsevents@2.3.3": false
