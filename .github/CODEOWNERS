@@ -22,6 +22,7 @@
 packages/*/src/                 @MetaMask/Web3Auth-Product
 packages/*/test/                @MetaMask/Web3Auth-Product
 test/                           @MetaMask/Web3Auth-Product
+.changeset/                     @MetaMask/Web3Auth-Product
 
 # Most restrictive — last match wins
 .github/CODEOWNERS              @MetaMask/Web3Auth-Admins
