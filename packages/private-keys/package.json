@@ -35,7 +35,7 @@
     "pre-commit": "lint-staged"
   },
   "dependencies": {
-    "@noble/curves": "^2.4.0",
+    "@noble/curves": "^2.5.0",
     "@tkey/common-types": "^18.0.0",
     "@toruslabs/metadata-helpers": "^9.0.0"
   },
